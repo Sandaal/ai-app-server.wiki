@@ -13,6 +13,10 @@ Vector search, memory, jobs, a model gateway, guardrails, sign-in and audit are 
 
 ---
 
+<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Four slides: architecture, enterprise security, hardware support, time to market" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market. Preview items are tested on emulated hardware so far; see <a href="Project-status-and-help-wanted">Project status</a>.</sub></p>
+
+## See it in action
+
 <p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/demo.gif" alt="From aiapp new to a chat that answers from your documents with sources" width="820"><br><sub>A real run: a local model on CPU via Ollama, with waits shortened.</sub></p>
 
 ## Start here
