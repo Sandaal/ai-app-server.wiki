@@ -1,0 +1,1 @@
+[Documentation](https://sandaal.github.io/ai-app-server/) · [Download](https://github.com/Sandaal/ai-app-server/releases/latest) · [Issues](https://github.com/Sandaal/ai-app-server/issues) · [Offer hardware access](https://github.com/Sandaal/ai-app-server/issues/new?template=hardware-offer.yml)
