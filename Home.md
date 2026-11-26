@@ -13,6 +13,8 @@ Vector search, memory, jobs, a model gateway, guardrails, sign-in and audit are 
 
 ---
 
+<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/demo.gif" alt="From aiapp new to a chat that answers from your documents with sources" width="820"><br><sub>A real run: a local model on CPU via Ollama, with waits shortened.</sub></p>
+
 ## Start here
 
 | If you want to… | Read |
