@@ -13,7 +13,7 @@ Vector search, memory, jobs, a model gateway, guardrails, sign-in and audit are 
 
 ---
 
-<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Four slides: architecture, enterprise security, hardware support, time to market" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market. Preview items are tested on emulated hardware so far; see <a href="Project-status-and-help-wanted">Project status</a>.<br><a href="https://sandaal.github.io/ai-app-server/videos/">Watch the four walkthrough videos</a> (3 to 5 minutes each, with captions).</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Five slides: architecture, enterprise security, hardware support, time to market, agent mesh" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market · Agent mesh. Preview items: emulated hardware so far, and the agent mesh comes in the next release (v4.0.0); see <a href="Project-status-and-help-wanted">Project status</a>.<br><a href="https://sandaal.github.io/ai-app-server/videos/">Watch the five walkthrough videos</a> (3 to 6 minutes each, with captions).</sub></p>
 
 ## See it in action
 
