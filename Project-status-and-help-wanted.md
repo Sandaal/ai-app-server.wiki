@@ -1,6 +1,6 @@
 # Project status and help wanted
 
-**Current release: v3.0.0.** We say exactly what has been tested, and how.
+**Current release: v4.0.0.** We say exactly what has been tested, and how.
 
 ## Tested for real
 - **Platform:** the single-server platform and all ten blueprints, run with real local models.
@@ -9,9 +9,16 @@
 - **App code and models:** Python and JavaScript handlers; local models on CPU.
 - **Integrations:** Redis clients, PostgreSQL with pgvector, HashiCorp Vault and MCP.
 - **Clusters:** three nodes, including a leader killed under load.
+- **The agent mesh (preview, new in v4.0):**
+  - end to end with real workers;
+  - the Prime Health showcase with Azure OpenAI;
+  - A2A with the official a2a-sdk;
+  - resilience tests (concurrency, crashes, a soak);
+  - a benchmark against the usual stack on Azure.
+- **Azure:** Prime Health deployed with `azd up` to Container Apps, with Azure OpenAI and Key Vault (read with a managed identity).
 
 ## Tested against fakes of the service
-Hosted model providers (OpenAI, Azure OpenAI, Anthropic, Gemini, Bedrock), speech-to-text, Kafka and Azure Event Hubs, Azure AI Search, Key Vault, Content Safety, Entra ID, SharePoint, OneDrive, S3, Azure Blob, and key brokers.
+Hosted model providers (OpenAI, Anthropic, Gemini, Bedrock; Azure OpenAI chat is also tested live), speech-to-text, Kafka and Azure Event Hubs, Azure AI Search, Content Safety, Entra ID, SharePoint, OneDrive, S3, Azure Blob, and key brokers.
 
 ## Preview: tested on emulated hardware only
 GPU serving with vLLM; hardware detection on multi-socket, CXL and Grace-class machines; vector tiering onto CXL memory; data-plane drivers for BlueField DPUs; and confidential apps on AMD SEV-SNP and Intel TDX.

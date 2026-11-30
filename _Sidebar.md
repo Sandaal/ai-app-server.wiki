@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 **Learn**
+- [Executive briefing: the AI-run company](https://sandaal.github.io/ai-app-server/executive/)
 - [Why AI App Server](Why-AI-App-Server)
 - [Quick start](Quick-start)
 - [The ten apps](The-ten-apps)
