@@ -40,7 +40,7 @@ aiapp deploy
 
 - **Web page:** open `http://127.0.0.1:8080/apps/hr-bot/` and ask a question. Answers cite their sources.
 - **API:** `POST /apps/hr-bot/chat`, from any language.
-- **Console:** the web console shows apps, traces, costs and the audit log.
+- **Admin:** open `http://127.0.0.1:8080/` and select **Open Admin** to see and manage the server and your apps: guardrails, models, keys, budgets, requests, costs and the audit log. [Guide](https://sandaal.github.io/ai-app-server/operate/console/).
 
 ## 5. Make it yours
 

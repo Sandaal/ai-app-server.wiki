@@ -15,11 +15,14 @@ OpenAI, Azure OpenAI, Anthropic, Google Gemini, AWS Bedrock, Ollama, llama.cpp a
 **Can it run without internet access?**
 Yes, with offline installs and local models.
 
+**Can I manage it in a browser?**
+Yes. [Admin](https://sandaal.github.io/ai-app-server/operate/console/) shows your server and apps, and changes guardrails, models, keys, budgets, secrets and backups.
+
 **High availability?**
 Form a cluster of three or more servers: every node serves, and data is replicated across nodes.
 
 **Is it free?**
-Yes. The server is free to download and use. The SDKs, example apps and templates are open source under Apache 2.0. You pay your model provider for what you use, and per-app budgets keep that in check.
+Yes. The server is free to download and use. The SDKs, example apps and templates are open source under Apache 2.0. You pay your model provider for what you use, and budgets per app, person and team keep that in check.
 
 **Where do I ask questions or report bugs?**
 [GitHub issues](https://github.com/Sandaal/ai-app-server/issues). For security issues, see [SECURITY.md](https://github.com/Sandaal/ai-app-server/blob/main/SECURITY.md).
