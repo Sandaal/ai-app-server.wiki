@@ -11,3 +11,4 @@
 - [Status and help wanted](Project-status-and-help-wanted)
 - [Releases](https://github.com/Sandaal/ai-app-server/releases)
 - [Documentation site](https://sandaal.github.io/ai-app-server/)
+- [YouTube channel](https://www.youtube.com/channel/UCP6IFZgucQqyAQYKiLsoYOQ)

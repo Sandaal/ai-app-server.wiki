@@ -13,7 +13,7 @@ Vector search, memory, jobs, a model gateway, guardrails, sign-in and audit are 
 
 ---
 
-<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Seven slides: architecture, enterprise security, hardware support, time to market, agent mesh, benchmark, admin and costs" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market · Agent mesh · Benchmark · Admin and costs. Preview items: emulated hardware so far, and the agent mesh is new in v4.0.0; see <a href="Project-status-and-help-wanted">Project status</a>.<br><a href="https://sandaal.github.io/ai-app-server/videos/">Watch the nine walkthrough videos</a> (3 to 7 minutes each, with captions).</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Seven slides: architecture, enterprise security, hardware support, time to market, agent mesh, benchmark, admin and costs" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market · Agent mesh · Benchmark · Admin and costs. Preview items: emulated hardware so far, and the agent mesh is new in v4.0.0; see <a href="Project-status-and-help-wanted">Project status</a>.<br><a href="https://sandaal.github.io/ai-app-server/videos/">Watch the nine walkthrough videos</a> (3 to 7 minutes each, with captions), also on our <a href="https://www.youtube.com/channel/UCP6IFZgucQqyAQYKiLsoYOQ">YouTube channel</a>.</sub></p>
 
 ## The AI-run company
 
