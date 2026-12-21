@@ -1,6 +1,6 @@
 # Project status and help wanted
 
-**Current release: v4.3.0.** We say exactly what has been tested, and how.
+**Current release: v4.5.0.** We say exactly what has been tested, and how.
 
 ## Tested for real
 - **Platform:** the single-server platform and all ten blueprints, run with real local models.
@@ -18,6 +18,7 @@
 - **Azure:** Prime Health deployed with `azd up` to Container Apps, with Azure OpenAI and Key Vault (read with a managed identity).
 - **Azure services, live on 2026-12-07:** Blob Storage, AI Search, Document Intelligence, AI Content Safety, Key Vault and Entra ID sign-in.
 - **Admin and the home page (v4.3):** in a browser, with real apps.
+- **v4.5:** live checks on Azure OpenAI for the Responses API, memory by meaning and summaries, choosing skills for free-text requests, live voice, prompt tuning with a live trial, and provenance; the rest with end-to-end tests. Most v4.5 features haven't been used by an outside company yet: [tell us](https://github.com/Sandaal/ai-app-server/discussions) if you'd like to be first.
 
 ## Tested against fakes of the service
 Hosted model providers (OpenAI, Anthropic, Gemini, Bedrock; Azure OpenAI chat is also tested live), speech-to-text, Kafka and Azure Event Hubs, Entra ID's Conditional Access, SharePoint, OneDrive, S3 and key brokers.

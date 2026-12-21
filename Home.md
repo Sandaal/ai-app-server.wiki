@@ -7,13 +7,13 @@
 Chat over your documents, document extraction, agents and approval workflows, from **one small config file**.<br>
 Vector search, memory, jobs, a model gateway, guardrails, sign-in and audit are already inside.
 
-**[Get started in 10 minutes](https://sandaal.github.io/ai-app-server/get-started/quickstart/)** · **[Download v4.3](https://github.com/Sandaal/ai-app-server/releases/latest)** · **[Executive briefing](https://sandaal.github.io/ai-app-server/executive/)** · **[Full documentation](https://sandaal.github.io/ai-app-server/)**
+**[Get started in 10 minutes](https://sandaal.github.io/ai-app-server/get-started/quickstart/)** · **[Download v4.5](https://github.com/Sandaal/ai-app-server/releases/latest)** · **[Executive briefing](https://sandaal.github.io/ai-app-server/executive/)** · **[Full documentation](https://sandaal.github.io/ai-app-server/)**
 
 </div>
 
 ---
 
-<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Seven slides: architecture, enterprise security, hardware support, time to market, agent mesh, benchmark, admin and costs" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market · Agent mesh · Benchmark · Admin and costs. Preview items: emulated hardware so far, and the agent mesh is new in v4.0.0; see <a href="Project-status-and-help-wanted">Project status</a>.<br><a href="https://sandaal.github.io/ai-app-server/videos/">Watch the eight walkthrough videos</a> (3 to 7 minutes each, with captions).</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Sandaal/ai-app-server/main/docs/assets/slides/features.gif" alt="Seven slides: architecture, enterprise security, hardware support, time to market, agent mesh, benchmark, admin and costs" width="880"><br><sub>Architecture · Enterprise security · Hardware support · Time to market · Agent mesh · Benchmark · Admin and costs. Preview items: emulated hardware so far, and the agent mesh is new in v4.0.0; see <a href="Project-status-and-help-wanted">Project status</a>.<br><a href="https://sandaal.github.io/ai-app-server/videos/">Watch the nine walkthrough videos</a> (3 to 7 minutes each, with captions).</sub></p>
 
 ## The AI-run company
 
@@ -64,6 +64,19 @@ aiapp deploy                                         # live: chat with citations
 ```
 
 Those three commands give you a production-ready chat over your documents: citations, conversation memory, a web page, an API, sign-in, quotas, audit and versioned deploys, with nothing else to install.
+
+## What's new in v4.5
+
+Two more things in v4.5. **Promises that can't be forgotten**: a referral, a refund or a call back gets an owner, a deadline and the proof that closes it, is chased when nobody moves it, and survives restarts ([Loops](https://sandaal.github.io/ai-app-server/build/loops/)). And **[Nine Oaks](https://github.com/Sandaal/ai-app-server/tree/main/apps/nine-oaks)**, a complete example for a family practice with seven offices: an AI front desk by message, text or call whose bookings code checks, a fax inbox, claims in X12, a workspace for every role, and a simulated week against a plain agent with the results published.
+
+Most AI apps answer the same way on day one hundred as on day one. In v4.5, apps get better at your work, and people approve new skills and prompts before they run:
+- **Learn skills from solved work:** a task the model solved once becomes a tested routine that runs without a model, once a person approves it. A model picks the right skill for a free-text request, or none.
+- **Remember each person:** memory found by meaning, and conversations summarized into lasting facts people can see and delete.
+- **Propose better prompts:** when live quality drops, a tuning run writes a better prompt, checks it on cases kept apart, and can try it on real requests before anyone approves.
+- **Show proof:** claims checked against their sources; signed records on streamed answers; C2PA in PDF and Office files; watermarks in photos.
+- **Also new:** live voice and video, generated pages people change together, approved metrics and charts, safe rollouts, autoscaling workers, data that stays home with cloud bursting, fleets of sites, and a key per customer organization.
+
+[Learned skills](https://sandaal.github.io/ai-app-server/build/skills/) · [Prompt tuning](https://sandaal.github.io/ai-app-server/build/tuning/) · [Content provenance](https://sandaal.github.io/ai-app-server/operate/provenance/) · [Walkthrough](https://sandaal.github.io/ai-app-server/videos/#9-agents-that-learn)
 
 ## What's new in v4.3
 
